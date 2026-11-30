@@ -66,14 +66,5 @@ I thrive in collaborative environments, mentor junior developers, and continuous
 * **Master of Computer Applications (MCA)** – Bundelkhand University (2021 – 2023)
 * **Bachelor of Arts (Mathematics & Anthropology)** – Lucknow University (2018 – 2021)
 
----
-
-## Projects
-
-| Project          | Description                                                                                   | Link                                          |
-| ---------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------- |
-| **Hirect** | A FastAPI-based backend application featuring secure authentication (JWT), role-based access control (admin/user), async database operations with SQLAlchemy and Alembic, and REST APIs for user and activity management..   |  |
-| **Resale.homes** | Real estate platform for buying, selling, and resale properties with advanced search filters. | [resale.homes](https://resale.homes/)         |
-| **SafeSender**   | Bulk WhatsApp marketing & contact management app with authentication and messaging templates. | [safesender.co](https://safesender.co/)       |
 
 ---
